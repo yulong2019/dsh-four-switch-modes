@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "四种模式",
+    "description": "通过输入框的模式 chip 或 /mode 命令，在同一会话中切换 Agent 模式（标准 / PTC / 极简 / 创造），无需重开会话。"
+  }
+}

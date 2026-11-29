@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Four modes",
+    "description": "Switch this session's agent mode (standard / PTC / minimal / creator) from a composer chip or the /mode command, without starting a new session."
+  }
+}
