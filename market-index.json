@@ -1,0 +1,27 @@
+{
+  "format": 1,
+  "title": { "en": "Community DSH plugins", "zh": "社区 DSH 插件" },
+  "description": { "en": "Community plugins for DeepSeek Harness.", "zh": "DeepSeek Harness 社区插件。" },
+  "plugins": [
+    {
+      "name": "dsh-four-switch-modes",
+      "title": { "en": "Four modes", "zh": "四种模式" },
+      "description": {
+        "en": "Switch a session's agent mode mid-conversation from a composer chip or the /mode command.",
+        "zh": "通过输入框 chip 或 /mode 命令，在同一会话中切换 Agent 模式（标准 / PTC / 极简 / 创造）。"
+      },
+      "repository": { "url": "https://github.com/yulong2019/dsh-four-switch-modes" },
+      "metadata": {
+        "keywords": ["agent-mode", "preset", "mode-switch"]
+      },
+      "versions": [
+        {
+          "version": "1.1.0",
+          "publishTimestamp": 1795924617,
+          "source": { "type": "git", "url": "https://github.com/yulong2019/dsh-four-switch-modes", "commit": "cef767599bba19311a72952a957e76c04e2f1afb" },
+          "engines": { "dsh": ">=0.2.0" }
+        }
+      ]
+    }
+  ]
+}
