@@ -45,7 +45,7 @@ Requires DeepSeek Harness `>= 0.2.0` (verified against `0.2.2-rc.5`).
 
 ## Notes
 
-- Switches are applied between turns; switching while a turn is running is not guarded.
+- Switches are applied between turns; switching while a turn is running is rejected (`Cannot switch mode while a turn is running.`).
 - Disabling the plugin removes the chip and the `/mode` command.
 
 ## License

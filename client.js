@@ -54,6 +54,8 @@ window.__ModuleLoader__.load({
           setBusy(false);
           if (result && result.ok === false) {
             setError(result.error && result.error.message ? result.error.message : 'failed');
+          } else if (result && result.ok === true && result.value === undefined) {
+            setError('unknown command: /mode');
           } else if (result && result.ok === true && result.value
             && result.value.result && result.value.result.kind === 'error') {
             setError(result.value.result.text);

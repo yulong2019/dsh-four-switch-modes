@@ -16,7 +16,7 @@ const ALIASES = Object.freeze({
   cordis: 'cordis', creator: 'cordis', creative: 'cordis',
 });
 
-export const inject = ['commands', 'agentPresets'];
+export const inject = ['commands', 'agentPresets', 'agents'];
 
 export function apply(ctx) {
   ctx.effect(() => ctx.commands.register({
@@ -28,6 +28,10 @@ export function apply(ctx) {
       const presetId = ALIASES[wanted];
       if (presetId === undefined) {
         return { kind: 'error', text: `Unknown mode "${wanted}". Use standard, ptc (code), minimal, cordis (creator).` };
+      }
+      const boundary = ctx.agents.turnBoundaryOf(agent.session);
+      if (boundary.openTurnStartSeq !== null) {
+        return { kind: 'error', text: 'Cannot switch mode while a turn is running.' };
       }
       try {
         const preset = await ctx.agentPresets.recompose(agent.ctx, presetId);
